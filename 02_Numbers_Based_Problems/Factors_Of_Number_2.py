@@ -6,5 +6,4 @@ def display_factors(no):
         i += 1
 
 number = int(input("Enter number : "))
-
 display_factors(number)
