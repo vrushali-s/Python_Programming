@@ -7,4 +7,4 @@ while(num != 0):
     rev = rev * 10 + digit
     num = num//10
 
-print("Reverse is : ", rev)
+print("Reverse number is : ", rev)

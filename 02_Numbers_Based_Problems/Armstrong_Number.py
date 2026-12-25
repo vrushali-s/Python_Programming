@@ -20,7 +20,6 @@ def check_armstrong(no):
 number = int(input("Enter number : "))
 
 result = check_armstrong(number)
-
 if(result):
     print("Number is armstrong")
 else:
