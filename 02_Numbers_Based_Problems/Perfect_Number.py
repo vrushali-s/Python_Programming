@@ -3,6 +3,7 @@ def check_perfect(no):
     for i in range(1, (no//2) + 1, 1):
             if(no % i == 0):
                 total += i 
+                
     return (no == total)
 
 number = int(input("Enter number : "))

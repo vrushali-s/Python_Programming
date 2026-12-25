@@ -8,7 +8,6 @@ def check_palindrome(no):
 
 
 number = int(input("Enter number : "))
-
 reverse = check_palindrome(number)
 
 if(number == reverse):

@@ -12,8 +12,6 @@ def check_prime(no):
 
     return flag
 
-
-
 number = int(input("Enter number : "))
 if(check_prime(number)):
     print("Number is prime")
