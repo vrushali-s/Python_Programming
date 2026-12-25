@@ -2,11 +2,13 @@ def check_automorphic(no):
     digit_count = 0
     square = no * no
     original_no = no
+    
     while(no != 0):
         digit_count += 1
         no = no // 10
 
     no = original_no
+
     while(digit_count != 0):
         no_digit = no % 10
         sq_digit = square % 10

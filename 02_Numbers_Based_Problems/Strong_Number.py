@@ -8,6 +8,7 @@ def check_strong(no):
     original = no
     fact_result = 0
     fact_sum = 0
+    
     while(no != 0):
         digit = no % 10
         no = no // 10
